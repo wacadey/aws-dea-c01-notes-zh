@@ -24,7 +24,7 @@ AWS Data Engineer Associate（DEA-C01）考试的速查事实、记忆口诀和�
 
 ## S3 速记（S3 Quick Facts） `#exam-tip`
 
-- **对象大小：** 0 字节到 5 TB；超过 5 GB 必须用分段上传（multipart upload）
+- **对象大小：** 0 字节到 **50 TB**（2025 年 12 月由 5 TB 提高）；超过 5 GB 必须用分段上传（multipart upload）；超过 5 TB 的对象需用分段/范围 GET 读取
 - **S3 Select / Glacier Select** —— 原地查询数据，无需完整取回
 - **加密默认值：** 默认 SSE-S3；需要控制密钥用 SSE-KMS；客户自带密钥用 SSE-C
 - **版本控制（Versioning）** —— 一旦启用，只能暂停（suspend），不能关闭
@@ -44,7 +44,7 @@ AWS Data Engineer Associate（DEA-C01）考试的速查事实、记忆口诀和�
 | **Lambda** | 超时 | 最长 15 分钟 |
 | **Lambda** | 内存 | 128 MB - 10 GB |
 | **Lambda** | 部署包大小 | 50 MB（压缩）/ 250 MB（解压） |
-| **Kinesis Data Streams** | 记录大小 | 最大 1 MB |
+| **Kinesis Data Streams** | 记录大小 | 默认 1 MiB，可调到 10 MiB（2025-10 起） |
 | **Kinesis Data Streams** | 单分片写入 | 1 MB/s 或 1,000 条记录/s |
 | **Kinesis Data Streams** | 单分片读取 | 2 MB/s（共享）或每个消费者 2 MB/s（增强型扇出，Enhanced Fan-Out） |
 | **Amazon Data Firehose** | 缓冲 | 0-900 秒 或 1-128 MB |

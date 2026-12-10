@@ -49,7 +49,11 @@ flowchart LR
 ## CloudTrail Lake
 
 - 托管的 **数据湖**，集中存储和分析 CloudTrail 事件
-- 日志最长保留 **7 年** `#exam-tip`
+- 保留期取决于计费方式 `#exam-tip`：
+  - **一年可延长保留（one-year extendable）**：默认 366 天，最长 **3,653 天（约 10 年）**，超过 366 天按量付费
+  - **七年保留（seven-year）**：最长 **2,557 天（约 7 年）**
+
+> 注：原文只写了"最长 7 年"，那是七年保留计费方式的上限；一年可延长方式最长可到约 10 年。
 - 数据转换为 **ORC 格式**，查询更高效
 - **基于 SQL 的查询界面**：用 `eventTime` 限定范围以控制成本；可用示例查询入门
 - **Event Channels**：与外部服务集成（Okta、LaunchDarkly、Clumio）
@@ -74,7 +78,7 @@ flowchart LR
 - CloudTrail = **"谁在什么时候做了什么"**（API 审计）
 - **Management Events** 默认开启；**Data Events** 需手动开启
 - **Insights** 检测异常的 **写** API 模式
-- **CloudTrail Lake** = 用 SQL 查询事件，保留 7 年，ORC 格式
+- **CloudTrail Lake** = 用 SQL 查询事件，最长保留约 7 年（七年计费）或约 10 年（一年可延长计费），ORC 格式
 - **Organization trail** = 集中记录组织内所有账户
 - CloudTrail 日志 → S3 → **Athena** 做临时排查
 - 日志投递约有 15 分钟延迟（非实时）

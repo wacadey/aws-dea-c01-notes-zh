@@ -49,7 +49,7 @@
 | **回答的问题** | "运行状况如何？" | "谁做了什么？" | "改了什么？" |
 | **关注点** | 指标、日志、告警 | API 调用记录 | 资源配置 |
 | **默认** | 始终开启 | 始终开启 | 需手动开启 |
-| **保留期** | 可配置（1 天–10 年） | 控制台 90 天 / S3 7 年 | 最长 7 年 |
+| **保留期** | 可配置（1 天–10 年） | Event history 90 天 / Trail 投递到 S3 可自行设定 / Lake 最长约 10 年 | 最长 7 年 |
 | **存储** | CloudWatch / S3 | S3 / CloudWatch Logs | S3（用 Athena 查询） |
 | **规则** | 告警、Metric Filters | 无规则（仅记录） | Managed + Custom 规则 |
 | **修复** | Lambda、Auto Scaling | EventBridge 触发 | SSM Automation、Lambda |

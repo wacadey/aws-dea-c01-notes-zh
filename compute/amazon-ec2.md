@@ -95,9 +95,11 @@ graph TB
 | 模式 | 折扣 | 承诺 | 适用场景 |
 |---|---|---|---|
 | **On-Demand** | 无 | 无 | 短期、不可预测的负载 |
-| **Reserved Instances** | 最高 **75%** | 1 年或 3 年 | 稳定、可预测的负载 |
+| **Reserved Instances** | 最高 **72%**（Standard；Convertible 最高 66%） | 1 年或 3 年 | 稳定、可预测的负载 |
 | **Spot Instances** | 最高 **90%** | 无（可能被中断） | 容错、灵活的负载 |
-| **Savings Plans** | 最高 **72%** | 1 年或 3 年 | 灵活或指定实例族的承诺 |
+| **Savings Plans** | 最高 **72%**（EC2 Instance SP；Compute SP 最高 66%） | 1 年或 3 年 | 灵活或指定实例族的承诺 |
+
+> 注：原文写 RI 最高 75%，AWS 官网现为 72%（Standard RI）。AWS 目前推荐优先用 Savings Plans，RI 主要用于 Savings Plans 尚未覆盖的服务。
 
 ### Spot Instance 详情
 - **Spot Fleet**：管理一组 Spot Instance 以满足目标容量
