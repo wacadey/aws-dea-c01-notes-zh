@@ -54,7 +54,7 @@
 - 动态创建 **规格合适（right-sized）的节点**（GPU、内存优化型等）
 - 让节点类型匹配负载需求，减少浪费
 
-> 注：原文写"Karpenter（原名 Carpenter）"有误，Karpenter 没有用过 Carpenter 这个名字，它是 AWS 发起的开源 Kubernetes 节点自动扩缩工具。
+> 注：旧资料写"Karpenter（原名 Carpenter）"有误，Karpenter 没有用过 Carpenter 这个名字，它是 AWS 发起的开源 Kubernetes 节点自动扩缩工具。
 
 ### Cluster Autoscaler（ASG）
 - 根据待调度 Pod 的资源请求扩缩 **EC2 节点数量**

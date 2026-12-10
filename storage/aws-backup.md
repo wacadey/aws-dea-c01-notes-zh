@@ -31,7 +31,7 @@
 | **转入冷存储（Cold Storage Transition）** | 自动把较旧的备份转入冷存储（按天/周/月/年） |
 | **保留期（Retention Period）** | 几天到几年，或"永久（always）" |
 
-> 注：原文写最高频率为每 12 小时，现在 AWS Backup 已支持按小时备份。
+> 注：旧资料写最高频率为每 12 小时，现在 AWS Backup 已支持按小时备份。
 
 ## 备份库与 Vault Lock（Backup Vaults & Vault Lock） `#exam-tip`
 

@@ -69,7 +69,7 @@ AWS Data Engineer Associate（DEA-C01）考试的速查事实、记忆口诀和�
 - **微服务解耦** → SQS
 - **扇出（fan-out）通知** → SNS
 
-> 注：原文写"实时 + 投递到 S3/Redshift → Firehose"，但 Firehose 是近实时，已改正。
+> 注：旧资料写"实时 + 投递到 S3/Redshift → Firehose"，但 Firehose 是近实时，已改正。
 
 ---
 
@@ -125,7 +125,7 @@ AWS Data Engineer Associate（DEA-C01）考试的速查事实、记忆口诀和�
 - **S3 桶策略** —— 基于资源；IAM 策略是基于身份的
 - **VPC 终端节点（VPC endpoint）** —— Gateway 类型（S3、DynamoDB）vs Interface 类型（其他所有服务）
 
-> 注：原文写"KMS 自动轮换仅限客户托管密钥、每年一次"，不够准确：自 2024 年起客户托管密钥可自定义轮换周期，AWS 托管密钥也会每年自动轮换（不可关闭）。
+> 注：旧资料写"KMS 自动轮换仅限客户托管密钥、每年一次"，不够准确：自 2024 年起客户托管密钥可自定义轮换周期，AWS 托管密钥也会每年自动轮换（不可关闭）。
 
 ---
 
@@ -138,7 +138,7 @@ AWS Data Engineer Associate（DEA-C01）考试的速查事实、记忆口诀和�
 - **Glue DataBrew** —— 可视化数据准备（无代码）
 - **FindMatches ML transform** —— 模糊去重
 
-> 注：原文列出的 Glue Elastic Views 一直停留在预览阶段，已停止开发，未正式发布，此处删除。
+> 注：旧资料列出的 Glue Elastic Views 一直停留在预览阶段，已停止开发，未正式发布，此处删除。
 
 ---
 
@@ -153,7 +153,7 @@ AWS Data Engineer Associate（DEA-C01）考试的速查事实、记忆口诀和�
 - **WLM（Workload Management，工作负载管理）** —— 按队列为查询分配优先级
 - **Redshift Serverless** —— 无需管理集群，按实际使用的计算容量（RPU 小时）付费
 
-> 注：原文写 Redshift Serverless "按查询付费"，实际是按 RPU 小时计费。
+> 注：旧资料写 Redshift Serverless "按查询付费"，实际是按 RPU 小时计费。
 
 ---
 

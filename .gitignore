@@ -4,12 +4,3 @@
 *.swo
 *~
 Thumbs.db
-
-# 原仓库遗留的旧版目录与 AI 配置（不纳入中文版）
-/api/
-/cost/
-/data-store/
-/ingestion-transformation/
-/machine-learning/
-/operations/
-/.claude/

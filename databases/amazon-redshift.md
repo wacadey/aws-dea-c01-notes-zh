@@ -124,7 +124,7 @@ FORMAT AS PARQUET;
 | `VACUUM SORT ONLY` | 只重新排序，不回收空间 |
 | `VACUUM REINDEX` | 分析交错排序键（interleaved sort key）+ 完整 vacuum |
 
-> 注：原文写 `VACUUM FULL` 会"重建索引"不准确——Redshift 没有传统索引，VACUUM FULL 是排序 + 回收空间；重新分析交错排序键的是 `VACUUM REINDEX`。
+> 注：旧资料写 `VACUUM FULL` 会"重建索引"不准确——Redshift 没有传统索引，VACUUM FULL 是排序 + 回收空间；重新分析交错排序键的是 `VACUUM REINDEX`。
 
 ## 工作负载管理（Workload Management, WLM）
 
@@ -177,7 +177,7 @@ FORMAT AS PARQUET;
 - **GRANT/REVOKE：** 对表/视图/schema 做细粒度授权
 - **身份联合（federation）**：通过 IAM Identity Center 或外部 IdP（如 Okta、Microsoft Entra ID）单点登录
 
-> 注：原文写的是"Amazon Cognito 集成"，Redshift 没有与 Cognito 的原生集成，已改为身份联合。
+> 注：旧资料写的是"Amazon Cognito 集成"，Redshift 没有与 Cognito 的原生集成，已改为身份联合。
 - **ODBC/JDBC** 连接第三方工具（客户端支持时一般优先 JDBC）
 - **Data API：** 无需管理连接即可执行 SQL（异步，适合微服务）
 
@@ -259,7 +259,7 @@ FORMAT AS PARQUET;
 - **领导节点** 会自己处理不需要计算节点的查询——可能成为瓶颈
 - 分布键选得不好会造成数据倾斜（data skew），拖慢性能
 
-> 注：原文称 SORT ONLY 和 FULL 必须手动运行，已过时。Redshift 自 2019 年起支持自动 vacuum sort（automatic vacuum sort），会在后台对带排序键的表自动排序。
+> 注：旧资料称 SORT ONLY 和 FULL 必须手动运行，已过时。Redshift 自 2019 年起支持自动 vacuum sort（automatic vacuum sort），会在后台对带排序键的表自动排序。
 
 ## 相关主题（Related Topics）
 

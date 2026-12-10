@@ -4,7 +4,7 @@
 
 全托管关系型数据库服务，支持以下引擎：**Aurora、PostgreSQL、MySQL、MariaDB、Oracle、SQL Server**。负责资源预置、打补丁、备份和扩展。**不适合大数据（Big Data）** 负载。
 
-> 注：RDS 自 2023 年底起还支持 **IBM Db2**，原文"六种引擎"的说法已不完整。
+> 注：RDS 自 2023 年底起还支持 **IBM Db2**，旧资料"六种引擎"的说法已不完整。
 
 ## 核心功能（Key Features）
 
@@ -14,7 +14,7 @@
 - **Storage Auto Scaling**——存储自动增长，零停机
 - **只读副本数量因引擎而异**：MySQL/MariaDB/PostgreSQL 最多 15 个，Oracle/SQL Server 最多 5 个
 
-> 注：原文"最多 5 个只读副本"已过时。自 2023 年起 RDS for MySQL、MariaDB、PostgreSQL 支持最多 15 个只读副本。
+> 注：旧资料"最多 5 个只读副本"已过时。自 2023 年起 RDS for MySQL、MariaDB、PostgreSQL 支持最多 15 个只读副本。
 
 ## 高可用（High Availability） `#important`
 

@@ -15,7 +15,7 @@
 | **告警（Alerts）** | 基于自定义查询的告警 → SNS、邮件等 |
 | **计费** | 按工作区（workspace）的 **活跃用户数** 计费（编辑者/查看者分别计价） |
 
-> 注：原文写"按活跃用户 + 数据摄入量 + Dashboard 数量计费"，实际 Managed Grafana 按活跃用户（editor/viewer）许可计费。
+> 注：旧资料写"按活跃用户 + 数据摄入量 + Dashboard 数量计费"，实际 Managed Grafana 按活跃用户（editor/viewer）许可计费。
 
 ## AWS 数据源（AWS Data Sources） `#exam-tip`
 

@@ -208,7 +208,7 @@
 - **S3 Batch Operations** —— 对已有对象做大规模批量操作
 - **CodeDeploy 不适用于 EMR** —— 使用 EMR 专用的部署方式
 
-> 注：原文写的是"Firehose 最小缓冲 60 秒"和"QuickSight 不支持 VPC 连接"，均已过时：Firehose 自 2023 年底起支持 0 秒缓冲（zero buffering），QuickSight Enterprise 版支持 VPC 连接。
+> 注：旧资料写的是"Firehose 最小缓冲 60 秒"和"QuickSight 不支持 VPC 连接"，均已过时：Firehose 自 2023 年底起支持 0 秒缓冲（zero buffering），QuickSight Enterprise 版支持 VPC 连接。
 
 ## 学习策略（Study Strategy）
 

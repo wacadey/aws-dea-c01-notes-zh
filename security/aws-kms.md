@@ -64,7 +64,7 @@
 | **DynamoDB** | AWS 拥有的密钥 | 可用 KMS CMK |
 | **CloudWatch Logs** | 默认服务端加密 | 支持 KMS 加密 |
 
-> 注：原文写 Redshift 和 CloudWatch Logs 默认不加密，已过时。CloudWatch Logs 始终对静态日志数据做服务端加密，KMS 是可选的增强；Redshift 自 2025 年起新建的预置集群默认加密，Redshift Serverless 始终加密。
+> 注：旧资料写 Redshift 和 CloudWatch Logs 默认不加密，已过时。CloudWatch Logs 始终对静态日志数据做服务端加密，KMS 是可选的增强；Redshift 自 2025 年起新建的预置集群默认加密，Redshift Serverless 始终加密。
 
 ## 考试要点（Exam Tips） `#exam-tip`
 

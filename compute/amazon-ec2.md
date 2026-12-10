@@ -88,7 +88,7 @@ graph TB
 - **IAM 角色（IAM Roles）**：附加到 EC2 上访问其他 AWS 服务（无需在代码中写入凭证）
 - **EBS 加密**：加密静态数据，以及 EC2 与 EBS 卷之间传输中的数据
 
-> 注：原文写"VPC Endpoints 保护 EC2 与 EBS 之间的传输数据"不准确。EC2 与 EBS 之间的流量不经过 VPC Endpoint，传输中加密靠启用 EBS 加密实现；VPC Endpoint 用于私有访问 S3、DynamoDB 等服务。
+> 注：旧资料写"VPC Endpoints 保护 EC2 与 EBS 之间的传输数据"不准确。EC2 与 EBS 之间的流量不经过 VPC Endpoint，传输中加密靠启用 EBS 加密实现；VPC Endpoint 用于私有访问 S3、DynamoDB 等服务。
 
 ## 计费模式（Pricing Models） `#exam-tip`
 
@@ -99,7 +99,7 @@ graph TB
 | **Spot Instances** | 最高 **90%** | 无（可能被中断） | 容错、灵活的负载 |
 | **Savings Plans** | 最高 **72%**（EC2 Instance SP；Compute SP 最高 66%） | 1 年或 3 年 | 灵活或指定实例族的承诺 |
 
-> 注：原文写 RI 最高 75%，AWS 官网现为 72%（Standard RI）。AWS 目前推荐优先用 Savings Plans，RI 主要用于 Savings Plans 尚未覆盖的服务。
+> 注：旧资料写 RI 最高 75%，AWS 官网现为 72%（Standard RI）。AWS 目前推荐优先用 Savings Plans，RI 主要用于 Savings Plans 尚未覆盖的服务。
 
 ### Spot Instance 详情
 - **Spot Fleet**：管理一组 Spot Instance 以满足目标容量

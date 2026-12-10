@@ -15,7 +15,7 @@
 | **命名** | 任意名称 | 必须以 **`.fifo`** 结尾（后缀计入 80 字符的队列名上限） |
 | **去重** | 否 | 5 分钟去重窗口 |
 
-> 注：Standard 队列的吞吐量官方说法是"近乎无限"，原文的约 15,000 msg/sec 并非上限。FIFO 队列开启高吞吐模式（high throughput mode）后，吞吐量可远超 300/3,000。2025 年 8 月起 SQS 消息大小上限提高到 1 MiB（考试题目中多仍按 256 KB）。
+> 注：Standard 队列的吞吐量官方说法是"近乎无限"，旧资料的约 15,000 msg/sec 并非上限。FIFO 队列开启高吞吐模式（high throughput mode）后，吞吐量可远超 300/3,000。2025 年 8 月起 SQS 消息大小上限提高到 1 MiB（考试题目中多仍按 256 KB）。
 
 > **无法转换** Standard → FIFO，必须新建 FIFO 队列。
 
@@ -99,7 +99,7 @@ graph LR
 | **计费** | 按请求 | 按分片小时（shard-hour） |
 | **使用场景** | 解耦、异步处理 | **流处理**、实时分析 |
 
-> 注：原文写 Kinesis Data Streams 为"恰好一次"，实际是至少一次（生产者或消费者重试都可能产生重复记录）；Kinesis Data Streams 自 2021 年起提供 On-Demand 容量模式，不再只能手动管理分片。
+> 注：旧资料写 Kinesis Data Streams 为"恰好一次"，实际是至少一次（生产者或消费者重试都可能产生重复记录）；Kinesis Data Streams 自 2021 年起提供 On-Demand 容量模式，不再只能手动管理分片。
 
 ## 最佳实践（Best Practices） `#important`
 

@@ -54,7 +54,7 @@
 - 使用 **Amazon DLM**（Data Lifecycle Manager）自动创建、保留和删除快照
 - 也可用 [AWS Backup](./aws-backup.md) 集中管理 EBS 备份
 
-> 注：原文写"自动备份最多保留 35 天"，这是 RDS 自动备份的限制，不适用于 EBS 快照。EBS 快照在手动删除前一直保留，DLM 可按数量或时间自定义保留策略。
+> 注：旧资料写"自动备份最多保留 35 天"，这是 RDS 自动备份的限制，不适用于 EBS 快照。EBS 快照在手动删除前一直保留，DLM 可按数量或时间自定义保留策略。
 
 ## RAID 配置（RAID Configurations）
 

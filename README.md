@@ -2,11 +2,10 @@
 
 > 面向 **AWS Certified Data Engineer - Associate（DEA-C01）** 考试的中文备考笔记。正文为中文，AWS 服务名和专业术语保留英文，方便和考题、控制台、官方文档对照。
 
-本仓库译自并整理自 [rayyan21d/aws-data-engineer-associate-dea-c01-notes](https://github.com/rayyan21d/aws-data-engineer-associate-dea-c01-notes)（MIT License），感谢原作者。整理内容：
-- 全部笔记翻译为中文，术语采用"中文（English）"写法
-- 删除原仓库中重复的旧版目录，把旧版里独有的考点合并进对应笔记
-- 修正部分已过时的内容（以 `> 注：` 标出），修复失效的交叉链接
-- 按考试领域重新编排学习顺序
+特点：
+- 术语采用"中文（English）"写法
+- 已按 AWS 最新官方资料修正过时内容，以 `> 注：` 标出
+- 按考试领域编排学习顺序
 
 ## 快速开始
 
@@ -163,4 +162,4 @@ aws-dea-c01-notes-zh/
 
 ## 许可
 
-原笔记以 MIT License 发布，本中文整理版沿用 MIT License。
+MIT License

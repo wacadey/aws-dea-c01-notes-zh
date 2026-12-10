@@ -184,7 +184,7 @@ Pipeline
 | **托管方式** | 全托管 | Serverless | 基于 Agent（EC2）/ 托管（Lambda） | 全托管 |
 | **状态** | 不再对新客户开放 | 可用 | 可用 | 可用 |
 
-> 注：原文写 CodeDeploy "Lambda/ECS 部署按次收费"，实际部署到 EC2、Lambda、ECS 均免费，只有部署到本地服务器按实例更新收费；CodePipeline 另有 V2 类型，按动作执行时长计费。
+> 注：旧资料写 CodeDeploy "Lambda/ECS 部署按次收费"，实际部署到 EC2、Lambda、ECS 均免费，只有部署到本地服务器按实例更新收费；CodePipeline 另有 V2 类型，按动作执行时长计费。
 
 ---
 

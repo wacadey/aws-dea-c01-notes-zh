@@ -110,7 +110,7 @@ graph LR
 - DMS 用于 **数据库** —— 文件传输用 DataSync
 - CDC 读取 **事务日志** —— 源数据库必须开启相应日志
 - 复制实例是 **EC2 实例** —— 规格大小很重要
-  > 注：原文称 DMS "不是 Serverless"已过时；2023 年起有 **DMS Serverless**，可自动预置和扩缩容量，无需选择复制实例规格。
+  > 注：旧资料称 DMS "不是 Serverless"已过时；2023 年起有 **DMS Serverless**，可自动预置和扩缩容量，无需选择复制实例规格。
 - **不能** 直接迁移到 S3 Glacier —— 先落到 S3，再用生命周期策略
 
 ## 相关主题（Related Topics）

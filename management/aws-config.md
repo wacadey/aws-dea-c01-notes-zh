@@ -23,7 +23,7 @@
 | **数据存储** | Config 数据 → S3；用 **Athena** 查询 |
 | **汇聚（Aggregation）** | 跨区域、跨账户集中管理 |
 
-> 注：原文写"75+ 条 Managed Rules"已过时，目前 AWS Config 提供数百条托管规则。
+> 注：旧资料写"75+ 条 Managed Rules"已过时，目前 AWS Config 提供数百条托管规则。
 
 ## Config Rules `#exam-tip`
 

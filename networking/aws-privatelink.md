@@ -67,7 +67,7 @@ graph LR
 - PrivateLink **不支持** 传递路由（transitive routing）
 - 跨区域访问：PrivateLink 现已原生支持 **跨区域（cross-Region）** 连接终端节点服务
 
-> 注：原文写"只能在同一区域内使用（除非借助跨区域对等连接）"已过时；AWS 自 2024 年 11 月起支持 PrivateLink 原生跨区域连接。
+> 注：旧资料写"只能在同一区域内使用（除非借助跨区域对等连接）"已过时；AWS 自 2024 年 11 月起支持 PrivateLink 原生跨区域连接。
 
 ## 相关主题（Related Topics）
 

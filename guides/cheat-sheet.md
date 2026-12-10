@@ -338,7 +338,7 @@ graph TB
 | **数据项最大大小** | 400 KB |
 | **IAM DB Auth** | 支持 RDS MySQL/PostgreSQL，**不**适用于 DynamoDB |
 
-> 注：原文写"分区键必须唯一"，只在简单主键时成立，已改正。
+> 注：旧资料写"分区键必须唯一"，只在简单主键时成立，已改正。
 
 ## Glue 速查（Glue Quick Reference） `#exam-tip`
 
@@ -395,7 +395,7 @@ graph TB
 | S3 一致性模型 | GET、PUT、LIST 都是强一致性 |
 | DMS 空表 | DMS 不迁移空表 |
 
-> 注：S3 Select 和 S3 Glacier Select 自 2024 年 7 月起不再对新客户开放，替代方案是用 Athena 查询或按字节范围获取；原文"QuickSight 不支持 VPC Connect"有误，QuickSight Enterprise 版支持 VPC 连接。
+> 注：S3 Select 和 S3 Glacier Select 自 2024 年 7 月起不再对新客户开放，替代方案是用 Athena 查询或按字节范围获取；旧资料"QuickSight 不支持 VPC Connect"有误，QuickSight Enterprise 版支持 VPC 连接。
 
 ## 安全速查（Security Quick Reference） `#important`
 

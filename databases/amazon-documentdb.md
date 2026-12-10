@@ -64,9 +64,9 @@ flowchart TB
 ## TTL（Time to Live）
 
 - 在 **日期（Date）类型字段** 上建 TTL 索引（与 MongoDB 用法相同），文档过期后 **自动删除**
-
-> 注：原文写的"Unix 纪元秒数""删除不产生写入费用"是 DynamoDB TTL 的特点。DocumentDB 的 TTL 字段是日期类型，删除操作按 I/O 计费。
 - 清理过期数据，让数据库保持精简
+
+> 注：旧资料写的"Unix 纪元秒数""删除不产生写入费用"是 DynamoDB TTL 的特点。DocumentDB 的 TTL 字段是日期类型，删除操作按 I/O 计费。
 
 ## 实例类型（Instance Classes）
 
@@ -91,7 +91,7 @@ flowchart TB
 - MongoDB 兼容性 **并非 100%**——部分功能可能有差异
 - 别和 DynamoDB 混淆：DocumentDB 的 TTL 用 **日期字段**，不是 Unix 纪元秒数
 
-> 注：原文写"没有内置跨区域复制"已过时。DocumentDB 自 2021 年起支持 Global Clusters（跨区域复制，用于容灾和就近读取）。
+> 注：旧资料写"没有内置跨区域复制"已过时。DocumentDB 自 2021 年起支持 Global Clusters（跨区域复制，用于容灾和就近读取）。
 
 ## 相关主题（Related Topics）
 

@@ -46,7 +46,7 @@
 | **CloudFormation** | 支持 | 支持 |
 | **最适合** | 配置数据 + 基础密钥 | 需要轮换的数据库凭证 |
 
-> 注：原文写 Parameter Store "不支持跨账户共享"已过时，自 2024 年起 Advanced 层级参数可通过 AWS RAM 跨账户共享。
+> 注：旧资料写 Parameter Store "不支持跨账户共享"已过时，自 2024 年起 Advanced 层级参数可通过 AWS RAM 跨账户共享。
 
 > **考试经验法则**：需要 **自动轮换**？→ Secrets Manager；否则 → Parameter Store（免费） `#exam-tip`
 

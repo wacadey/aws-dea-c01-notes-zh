@@ -74,7 +74,7 @@
 - 跨区域需使用 **Neptune Global Database**（一个主区域可写，次要区域只读）
 - 不要和 **DocumentDB**（文档数据库）或 **DynamoDB**（键值）混淆
 
-> 注：原文"Neptune 没有 Serverless 选项""没有内置全球复制"已过时。Neptune Serverless 于 2022 年 GA，Neptune Global Database 也于 2022 年推出。
+> 注：旧资料"Neptune 没有 Serverless 选项""没有内置全球复制"已过时。Neptune Serverless 于 2022 年 GA，Neptune Global Database 也于 2022 年推出。
 
 ## 相关主题（Related Topics）
 

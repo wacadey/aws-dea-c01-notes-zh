@@ -21,7 +21,7 @@
 | **Provisioned** | 固定吞吐量，与存储大小无关；可随时修改 | 存储量小但需要高吞吐 |
 | **Elastic** | 自动扩展，最高 3 GiB/s 读、1 GiB/s 写 | 不可预测的负载 |
 
-> 注：原文把 Bursting 标为默认模式；现在用控制台创建文件系统时默认是 **Elastic**，AWS 也推荐优先使用 Elastic。Elastic 的吞吐上限此后已多次提高，具体数值以官方文档为准。
+> 注：旧资料把 Bursting 标为默认模式；现在用控制台创建文件系统时默认是 **Elastic**，AWS 也推荐优先使用 Elastic。Elastic 的吞吐上限此后已多次提高，具体数值以官方文档为准。
 
 ## 存储类别（Storage Classes）
 

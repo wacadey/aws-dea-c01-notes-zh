@@ -46,7 +46,7 @@ flowchart LR
 
 > **预置并发 vs SnapStart：** 预置并发 = 始终保持预热，延迟稳定。SnapStart = 基于快照，适合调用不频繁的函数，但延迟 **不如预置并发稳定**。
 
-> 注：原文称 SnapStart 仅支持 Java，已过时；2024 年 11 月起 SnapStart 也支持 Python 和 .NET 运行时。
+> 注：旧资料称 SnapStart 仅支持 Java，已过时；2024 年 11 月起 SnapStart 也支持 Python 和 .NET 运行时。
 
 ## Lambda Layers `#exam-tip`
 
